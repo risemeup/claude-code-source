@@ -1,0 +1,4 @@
+node_modules
+dist
+bun-darwin-aarch64
+bun-darwin-aarch64.zip
